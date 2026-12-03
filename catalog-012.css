@@ -1,0 +1,33 @@
+.product-specification{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  margin:16px 0;
+}
+.product-specification div{
+  padding:8px 12px;
+  border-radius:8px;
+  background:var(--surface);
+}
+.product-specification dt{color:var(--muted);font-size:.875rem}
+.product-specification dd{margin:0;font-weight:650;overflow-wrap:anywhere}
+#calc .inputs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#calc .input{width:100%;min-width:0}
+.offer-snapshot{color:var(--muted)}
+.directory-prices td:first-child,.directory-prices th:first-child{min-width:160px}
+.directory-prices :is(th,td){white-space:normal}
+.quick-card .category-price{margin-top:4px;font-weight:700;color:inherit}
+.quick-card .category-availability{margin-top:4px;font-size:.75rem}
+@media(max-width:359px){
+  #calc .inputs,.product-specification{grid-template-columns:1fr}
+}
+.directory-filters{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:end;
+  gap:12px;
+  margin-block:12px;
+}
+.directory-filters .field{flex:1 1 124px;min-width:0}
+.directory-filters select{width:100%;min-width:0}
+.directory-filters .button{flex:none}
